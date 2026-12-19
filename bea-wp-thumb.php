@@ -30,6 +30,7 @@ function bea_dynimg_image_sizes_advanced( $sizes ) {
 
 	foreach ( $default_sizes as $size => $name ) {
 		if ( ! isset( $sizes[ $size ] ) ) {
+			unset( $default_sizes[ $size ] );
 			continue;
 		}
 		$default_sizes[ $size ] = $sizes[ $size ];
